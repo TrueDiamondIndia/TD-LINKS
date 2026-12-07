@@ -93,7 +93,7 @@
 
     /* City filter */
     .cities {
-      display: flex; gap: 8px; overflow-x: auto; margin: 20px -16px 0; padding: 2px 16px 6px;
+      display: flex; gap: 8px; overflow-x: auto; margin: 26px -16px 0; padding: 2px 16px 6px;
       scrollbar-width: none; scroll-snap-type: x proximity;
     }
     .cities::-webkit-scrollbar { display: none; }
@@ -159,7 +159,6 @@
   <main class="wrap">
     <header>
       <img class="logo" src="logo.png" alt="True Diamond" width="600" height="450">
-      <p class="tagline">Visit a True Diamond store <em>near you</em></p>
       <nav class="socials" aria-label="Social links">
         <a href="https://api.whatsapp.com/send/?phone=919076009085&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" aria-label="WhatsApp">
           <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
@@ -174,24 +173,7 @@
       </nav>
     </header>
 
-    <section class="primary" aria-label="Quick links">
-      <a class="btn btn-gold" href="https://api.whatsapp.com/send/?phone=919076009085&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-        <span class="label">Chat with us on WhatsApp</span>
-        <svg class="arrow" viewBox="0 0 24 24"><use href="#i-arrow"/></svg>
-      </a>
-      <a class="btn btn-line" href="https://truediamond.in/?utm_source=instagram&utm_medium=bio&utm_campaign=linkinbio" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><use href="#i-bag"/></svg>
-        <span class="label">Shop on truediamond.in</span>
-        <svg class="arrow" viewBox="0 0 24 24"><use href="#i-arrow"/></svg>
-      </a>
-    </section>
-
-    <section class="section" aria-labelledby="stores-h">
-      <p class="eyebrow">12 stores across India</p>
-      <h2 id="stores-h">Our <em>Stores</em></h2>
-      <div class="divider"></div>
-
+    <section class="stores-section" aria-label="Our stores">
       <div class="cities" role="group" aria-label="Filter stores by city" id="cities"></div>
       <div class="stores" id="stores"></div>
     </section>
@@ -201,6 +183,9 @@
       <h2 id="follow-h">Follow <em>Us</em></h2>
       <div class="divider"></div>
       <div class="follow">
+        <a class="btn btn-line" href="https://api.whatsapp.com/send/?phone=919076009085&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><span class="label">WhatsApp</span>
+          <svg class="arrow" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-line" href="https://pin.it/3X3tm4hEL" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24"><use href="#i-pin"/></svg><span class="label">Pinterest</span>
           <svg class="arrow" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>

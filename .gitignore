@@ -1,0 +1,3 @@
+# Full-size original photos stay local; the site uses the resized copies in images/
+/*.jpg
+/*.jpeg
